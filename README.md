@@ -70,3 +70,4 @@ Yes, expect roughly 30 percent more space than the 44.1 kHz folder, and the 32-b
 Cinesamples and Cineperc are trademarks of Cinesamples, Inc. Kontakt is a trademark of Native Instruments GmbH. This page documents the Windows distribution of Cineperc Core; content licensing and activation are handled through Cinesamples accounts.
 
 <!-- m:10e4b0702c -->
+
